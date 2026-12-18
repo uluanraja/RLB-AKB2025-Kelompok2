@@ -183,7 +183,7 @@ Dengan taraf nyata $\alpha = 0{,}05$ (uji dua arah, df = 506), diperoleh nilai k
 | `log(PoU)` | −2,384e-03 | 1,106e-03 | −2,156 | 0,0315 | `*` |
 | `log(Pengeluaran)` | 4,533e-02 | 4,022e-03 | 11,269 | `< 2e-16` | `***` |
 
-*Kode signifikansi: `***` $p < 0{,}001$, `*` $p < 0{,}05$.* Seluruh parameter signifikan secara parsial pada taraf 5% (lima prediktor signifikan pada taraf 0,1% dan `log(PoU)` signifikan pada taraf 5%).
+*Kode signifikansi:* `***` *p* < 0,001, `*` *p* < 0,05. Seluruh parameter signifikan secara parsial pada taraf 5% (lima prediktor signifikan pada taraf 0,1% dan `log(PoU)` signifikan pada taraf 5%).
 
 ### 3. Interpretasi Koefisien Regresi
 Karena variabel respons berbentuk resiprokal (`1/AKB`), tanda koefisien berkebalikan terhadap AKB asli (tanda negatif menurunkan `1/AKB` / berasosiasi dengan **naiknya AKB**, sedangkan tanda positif menaikkan `1/AKB` / berasosiasi dengan **turunnya AKB**), dengan asumsi *ceteris paribus*:
