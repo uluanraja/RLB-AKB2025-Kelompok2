@@ -156,7 +156,12 @@ Kombinasi transformasi resiprokal **`1/AKB`** serta logaritma natural pada **`P0
 ## Hasil Uji F, Uji t, dan Interpretasi Koefisien
 Berdasarkan estimasi OLS pada model transformasi terhadap **513 kabupaten/kota** (1 intersep dan 6 prediktor; df residual = **506**), diperoleh persamaan regresi dugaan:
 
-$$\widehat{\frac{1}{\text{AKB}}} = -0{,}3106 - 0{,}0076 \ln(\text{P0}) - 0{,}0032\,\text{RLS\_P} - 0{,}0602\,\text{Melahirkan\_Dini} + 0{,}0002\,\text{Sanitasi} - 0{,}0024 \ln(\text{PoU}) + 0{,}0453 \ln(\text{Pengeluaran})$$
+```math
+\begin{aligned}
+\widehat{\frac{1}{\text{AKB}}} &= -0{,}3106 - 0{,}0076 \ln(\text{P0}) - 0{,}0032\,\text{RLS\_P} - 0{,}0602\,\text{Melahirkan\_Dini} \\
+&\quad + 0{,}0002\,\text{Sanitasi} - 0{,}0024 \ln(\text{PoU}) + 0{,}0453 \ln(\text{Pengeluaran})
+\end{aligned}
+```
 
 ### 1. Uji Simultan (Uji F) dan Kelayakan Model
 - **F-hitung:** `144,3` (df1 = 6, df2 = 506) vs **F-tabel ($\alpha = 0{,}05$):** `2,1165`
