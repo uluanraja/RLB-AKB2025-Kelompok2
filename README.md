@@ -62,7 +62,7 @@ Pemilihan variabel dalam penelitian ini berlandaskan pada kerangka kelangsungan 
    - Ekstraksi vektor dugaan koefisien dari baris $1$ hingga $p$ kolom respons serta nilai SSE dari elemen posisi $(p+1,\,p+1)$.
 5. **Estimasi Regresi Menggunakan Metode Dekomposisi Cholesky**  
    Faktorisasi matriks simetris definit positif $X^TX$ menjadi $LL^T$ untuk menyelesaikan persamaan normal tanpa menghitung invers secara langsung melalui:
-   - Pembentukan matriks $X^TX$berukuran$p \times p$dan vektor$X^Ty$ pada model regresi terpilih.
+   - Pembentukan matriks $X^TX$ berukuran $p \times p$ dan vektor $X^Ty$ pada model regresi terpilih.
    - Faktorisasi $X^TX = LL^T$.
    - Penyelesaian substitusi maju ($Lz = X^Ty$) dan substitusi mundur ($L^T\beta = z$) untuk memperoleh vektor dugaan koefisien $\beta$ (serta perhitungan SSE dari $y^Ty - z^Tz$).
 6. **Evaluasi dan Perbandingan Metode Estimasi**  
