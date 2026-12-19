@@ -308,7 +308,7 @@ Dengan demikian, ketiga metode konsisten dan sama-sama valid untuk digunakan pad
 ## 🚀 Cara Menjalankan
 1. Unduh atau *clone* repositori ini:
    ```bash
-   git clone [https://github.com/uluanraja/Regresi_AKB_2025_Sweep_Cholesky_OLS.git](https://github.com/uluanraja/Regresi_AKB_2025_Sweep_Cholesky_OLS.git)
+   git clone [https://github.com/uluanraja/Regresi_AKB_2025_Kelompok2.git](https://github.com/uluanraja/Regresi_AKB_2025_Kelompok2.git)
    ```
 2. Pastikan paket R berikut sudah terpasang: `readxl`, `writexl`, `car`, dan `lmtest`.
 3. Buka dan jalankan `Source Code/analisis_akb_2025.R` dari direktori utama repositori.
