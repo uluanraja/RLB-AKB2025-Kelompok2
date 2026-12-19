@@ -12,7 +12,7 @@ Institut Pertanian Bogor — 2026
 ---
 
 ## 📌 Pendahuluan
-Proyek ini menganalisis faktor-faktor yang berasosiasi dengan Angka Kematian Bayi (AKB) pada tingkat kabupaten/kota di Indonesia tahun 2025 menggunakan regresi linier berganda dengan mengimplementasikan dan membandingkan metode **Sweep Operator**, **Dekomposisi Cholesky**, serta **Ordinary Least Squares (OLS)**. Perbandingan ini dilakukan untuk melihat perbedaan maupun konsistensi hasil estimasi dari ketiga metode sekaligus memastikan ketepatan pendekatan perhitungan dalam memodelkan hubungan antara variabel penjelas dengan AKB antarwilayah (variabel respon).
+Proyek ini bertujuan untuk menganalisis faktor-faktor yang berasosiasi dengan Angka Kematian Bayi (AKB) pada tingkat kabupaten/kota di Indonesia tahun 2025 menggunakan regresi linier berganda dengan mengimplementasikan dan membandingkan metode **Sweep Operator**, **Dekomposisi Cholesky**, serta **Ordinary Least Squares (OLS)**. Perbandingan ini dilakukan untuk melihat perbedaan maupun konsistensi hasil estimasi dari ketiga metode sekaligus memastikan ketepatan pendekatan perhitungan dalam memodelkan hubungan antara variabel penjelas dengan AKB antarwilayah (variabel respon).
 
 ---
 
