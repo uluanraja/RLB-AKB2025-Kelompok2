@@ -306,12 +306,11 @@ Dengan demikian, ketiga metode konsisten dan sama-sama valid untuk digunakan pad
 ```
 
 ## 🚀 Cara Menjalankan
-1. Unduh atau *clone* repositori ini:
-   ```bash
-   git clone [https://github.com/uluanraja/Regresi_AKB_2025_Kelompok2.git](https://github.com/uluanraja/Regresi_AKB_2025_Kelompok2.git)
+1. Pastikan paket R berikut sudah terpasang: `readxl`, `writexl`, `car`, `lmtest`, `dplyr`, `tidyr`, `ggplot2`, dan `corrplot`. Jika belum, jalankan perintah berikut di R Console:
+   ```r
+   install.packages(c("readxl", "writexl", "car", "lmtest", "dplyr", "tidyr", "ggplot2", "corrplot"))
    ```
-2. Pastikan paket R berikut sudah terpasang: `readxl`, `writexl`, `car`, dan `lmtest`.
-3. Buka dan jalankan `Source Code/analisis_akb_2025.R` dari direktori utama repositori.
+2. Unduh seluruh isi repositori, lalu buka dan jalankan `Source Code/analisis_akb_2025.R` dari direktori utama repositori.
 
 ## 📚 Daftar Pustaka
 - Badan Pusat Statistik (BPS). (2025–2026). Data Indikator Angka Kematian Bayi (hasil SUPAS 2025) dan Indikator Sosial Ekonomi Tingkat Kabupaten/Kota.
