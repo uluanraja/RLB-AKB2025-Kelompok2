@@ -70,10 +70,10 @@ Pemilihan variabel dalam penelitian ini berlandaskan pada kerangka kelangsungan 
    Operasi baris elementer pada matriks $X^TX$ untuk memperoleh dugaan koefisien, *Sum of Squares Error* (SSE), dan *generalized inverse* secara bersamaan melalui:
    - Pembentukan matriks *augmented* $M$ berukuran $(p+1) \times (p+1)$ dari komponen $X^TX$, $X^Ty$, $y^TX$, dan $y^Ty$ pada model regresi terpilih (dengan $p$ menyatakan jumlah parameter, meliputi intersep dan prediktor).
    - Pelaksanaan operasi *sweep* secara bertahap pada indeks pivot $k = 1$ hingga $p$, sementara baris dan kolom respons dibiarkan tidak di-*sweep*.
-   - Ekstraksi vektor dugaan koefisien dari baris $1$ hingga $p$ kolom respons serta nilai SSE dari elemen posisi $(p+1,\,p+1)$.
+   - Ekstraksi vektor dugaan koefisien dari baris $1$ hingga $p$ kolom respons serta nilai SSE dari elemen posisi $(p+1,p+1)$.
 5. **Estimasi Regresi Menggunakan Metode Dekomposisi Cholesky**  
    Faktorisasi matriks simetris definit positif $X^TX$ menjadi $LL^T$ untuk menyelesaikan persamaan normal tanpa menghitung invers secara langsung melalui:
-   - Pembentukan matriks $X^TX$berukuran$p \times p$dan vektor$X^Ty$ pada model regresi terpilih.
+   - Pembentukan matriks $X^TX$ berukuran $p \times p$ dan vektor $X^Ty$ pada model regresi terpilih.
    - Faktorisasi $X^TX = LL^T$.
    - Penyelesaian substitusi maju ($Lz = X^Ty$) dan substitusi mundur ($L^T\beta = z$) untuk memperoleh vektor dugaan koefisien $\beta$ (serta perhitungan SSE dari $y^Ty - z^Tz$).
 6. **Evaluasi dan Perbandingan Metode Estimasi**  
@@ -234,7 +234,7 @@ Karena variabel respons berbentuk resiprokal (`1/AKB`), pembacaan tanda koefisie
 - **SSE (*Sweep Operator*):** `0,08020521`
 
 ### 🧩 2. Dekomposisi Cholesky
-Dekomposisi Cholesky memfaktorkan matriks simetris definit positif $X^TX$ berukuran $7 \times 7$ menjadi hasil kali matriks segitiga bawah dan transposnya ($LL^T$) untuk menyelesaikan persamaan normal secara efisien tanpa menghitung invers secara langsung. Vektor $z$diperoleh lewat substitusi maju ($Lz = X^Ty$), dugaan koefisien $\beta$ diperoleh lewat substitusi mundur ($L^T\beta = z$), dan SSE dihitung dari $y^Ty - z^Tz$.
+Dekomposisi Cholesky memfaktorkan matriks simetris definit positif $X^TX$ berukuran $7 \times 7$ menjadi hasil kali matriks segitiga bawah dan transposnya ($LL^T$) untuk menyelesaikan persamaan normal secara efisien tanpa menghitung invers secara langsung. Vektor $z$ diperoleh lewat substitusi maju ($Lz = X^Ty$), dugaan koefisien $\beta$ diperoleh lewat substitusi mundur ($L^T\beta = z$), dan SSE dihitung dari $y^Ty - z^Tz$.
 
 | Parameter | Koefisien | Std. Error |
 | :--- | :---: | :---: |
