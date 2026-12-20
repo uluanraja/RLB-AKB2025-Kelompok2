@@ -7,7 +7,7 @@ Institut Pertanian Bogor — 2026
 
 - Uluan Raja Sitorus (`X1005261003`)
 - Wildatunnisa (`M0501261031`)
-- Meiliawati (`M0501261018`)
+- Meliawati (`M0501261018`)
 
 ---
 
